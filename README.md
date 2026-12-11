@@ -8,11 +8,10 @@
   <a href="mailto:kadaboinashashi2662@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-ff5a4e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="230" alt="Coding animation">
-
-<img src="assets/terminal.svg" width="560" alt="Terminal showing Shashi's role, focus areas, shipped and in-progress projects, education and contact">
-
-<br clear="right">
+<p>
+  <img src="assets/terminal.svg" width="64%" alt="Terminal showing Shashi's role, focus areas, shipped and in-progress projects, education and contact">
+  <img align="right" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="32%" alt="Coding animation">
+</p>
 
 ## 🧠 What I build
 
