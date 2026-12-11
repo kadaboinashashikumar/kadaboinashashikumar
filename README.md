@@ -1,11 +1,14 @@
+<h1 align="center">Hi, I'm Shashi Kumar Kadaboina 👋</h1>
+<p align="center"><b>AI/ML Engineer</b> · LLM apps · RAG · Recommendation systems · Computer vision</p>
+
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Shashi Kumar Kadaboina — AI/ML Engineer">
+  <img src="assets/room.svg" width="100%" alt="Pixel-art scene: Shashi coding at night, one monitor showing a neural network and the other typing code">
 </p>
 
 <p align="center">
-  <a href="https://shashikadaboina.vercel.app"><img src="https://img.shields.io/badge/Portfolio-shashikadaboina.vercel.app-2238ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://shashikadaboina.vercel.app"><img src="https://img.shields.io/badge/Portfolio-shashikadaboina.vercel.app-ff3fd0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/shashi-kumar-kadaboina-a7a67420a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:kadaboinashashi2662@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-ff5a4e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:kadaboinashashi2662@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-ffd23f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p>
